@@ -34,9 +34,9 @@ public class Player extends Entity {
 		maxHealth=6;
 		sound = new SoundEffects();
 		dyingTimer=160;
-		keys=3;
+		keys=0;
 		money=0;
-		bowObtained=true;
+		bowObtained=false;
 		action=false;
 		actionTimer=9;
 		actionCoolDown=0;

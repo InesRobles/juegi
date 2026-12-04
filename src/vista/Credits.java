@@ -77,8 +77,7 @@ public class Credits extends JPanel{
         String texto5="Diseño de niveles: ";
         String texto6="Manuel González Marquínez";
         String texto7="Arte: ";
-        String texto8="Nintendo";
-        String texto9="Sonido y Musica: ";
+        String texto8="Inés Robles Zamora";
         String texto10="Desarrollado en: ";
         String texto11="Java";
         String texto12="Eclipse IDE";
@@ -102,10 +101,6 @@ public class Credits extends JPanel{
         g.drawString(texto6, (SCREEN_WIDTH - fm.stringWidth(texto6)) / 2, y);
         y += 100;
         g.drawString(texto7, (SCREEN_WIDTH - fm.stringWidth(texto7)) / 2, y);
-        y += 70;
-        g.drawString(texto8, (SCREEN_WIDTH - fm.stringWidth(texto8)) / 2, y);
-        y += 100;
-        g.drawString(texto9, (SCREEN_WIDTH - fm.stringWidth(texto9)) / 2, y);
         y += 70;
         g.drawString(texto8, (SCREEN_WIDTH - fm.stringWidth(texto8)) / 2, y);
         y += 100;

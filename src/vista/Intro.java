@@ -28,10 +28,10 @@ public class Intro extends JPanel {
     private Font font;
     
     private String[][] paginas = {
-        {"En el pequeño pueblo de Ilerna, ", "solo los caballeros más valientes ", "podían convertirse en su Protector."},
-        {"Para lograrlo, ", " debían superar una última prueba:", "encontrar tres llaves ocultas", "y abrir el camino hacia una mazmorra olvidada."},
-        {"Dentro de la cueva aguardaba el desafío final.", "Una enorme araña que custodiaba el destino de", "aquellos que se atrevieran a enfrentarse a ella"}
-    };
+    	    {"En el pequeño reino de Valdoria, ", "solo los caballeros más valientes ", "podían convertirse en su Protector."},
+    	    {"Para lograrlo, ", " debían superar una última prueba:", "encontrar tres llaves ocultas ", "y abrir el camino hacia la fortaleza olvidada."},
+    	    {"En lo más profundo aguardaba el desafío final.", "Un extraño robot negro, de ojos rojos,", "custodiaba el destino de ", "aquellos que se atrevieran a enfrentarse a él."}
+    	};
     private BackgroundMusic music;
 	public Intro(GameWindow gw) {
 		music = new BackgroundMusic();
